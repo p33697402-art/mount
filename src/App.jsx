@@ -5,7 +5,7 @@ import Navbar from "./components/section1/Navbar";
 import Logo from "./components/section1/LoGo";
 
 import Bg from "./components/section1/BgTemp";
-import Lefttext from "./components/section1/lefttext";
+import Lefttext from "./components/section1/Lefttext";
 import BackgroundImage from "./components/section-2/Backgroun-image";
 import LeftSideText from "./components/section-2/left-side-text";
 import Background from "./components/section-3/Background";
