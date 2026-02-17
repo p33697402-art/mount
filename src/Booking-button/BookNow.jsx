@@ -5,7 +5,7 @@ const BookNowButton = () => {
   const navigate = useNavigate();
 
   const handleClick = () => {
-    navigate("/booking"); // App.jsx me defined route
+    navigate("/booking");  
   };
 
   return (
