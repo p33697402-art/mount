@@ -2,7 +2,7 @@ import React from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/section1/Navbar";
-import Logo from "./components/section1/logo";
+import Logo from "./components/section1/LoGo";
 
 import Bg from "./components/section1/BgTemp";
 import Lefttext from "./components/section1/lefttext";
